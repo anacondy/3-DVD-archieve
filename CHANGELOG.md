@@ -1,6 +1,6 @@
-# Changelog — Workflow #183
+# Changelog — Workflow #184
 
-**Generated:** 2026-12-14
+**Generated:** 2026-12-15
 
 ## 🆕 New Repositories (5)
 
@@ -10,10 +10,14 @@
 - **Image-sets--SEO**: https://anacondy.github.io/Image-sets--SEO/ (status: 404)
 - **sansad-qa**: https://anacondy.github.io/sansad-qa/ (status: 404)
 
+## 🔄 Status Changes (1)
+
+- **CARTO-flight-Gemini**: active → building
+
 ## Summary
 
-- **Total in repos.json:** 92 (active: 92, building: 0)
+- **Total in repos.json:** 92 (active: 91, building: 1)
 - **Excluded 404s:** 5
 - **New this run:** 5
 - **Removed this run:** 0
-- **Status changes:** 0
+- **Status changes:** 1
