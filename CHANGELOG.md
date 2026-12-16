@@ -1,6 +1,6 @@
-# Changelog — Workflow #184
+# Changelog — Workflow #185
 
-**Generated:** 2026-12-15
+**Generated:** 2026-12-16
 
 ## 🆕 New Repositories (5)
 
@@ -12,11 +12,11 @@
 
 ## 🔄 Status Changes (1)
 
-- **CARTO-flight-Gemini**: active → building
+- **CARTO-flight-Gemini**: building → active
 
 ## Summary
 
-- **Total in repos.json:** 92 (active: 91, building: 1)
+- **Total in repos.json:** 92 (active: 92, building: 0)
 - **Excluded 404s:** 5
 - **New this run:** 5
 - **Removed this run:** 0
