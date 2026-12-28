@@ -1,6 +1,6 @@
-# Changelog — Workflow #196
+# Changelog — Workflow #197
 
-**Generated:** 2026-12-27
+**Generated:** 2026-12-28
 
 ## 🆕 New Repositories (5)
 
@@ -10,10 +10,14 @@
 - **Image-sets--SEO**: https://anacondy.github.io/Image-sets--SEO/ (status: 404)
 - **sansad-qa**: https://anacondy.github.io/sansad-qa/ (status: 404)
 
+## 🔄 Status Changes (1)
+
+- **Poster-scanner-2-**: active → building
+
 ## Summary
 
-- **Total in repos.json:** 92 (active: 92, building: 0)
+- **Total in repos.json:** 92 (active: 91, building: 1)
 - **Excluded 404s:** 5
 - **New this run:** 5
 - **Removed this run:** 0
-- **Status changes:** 0
+- **Status changes:** 1
